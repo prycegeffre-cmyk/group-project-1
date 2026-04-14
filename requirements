@@ -1,0 +1,11 @@
+git clone https://github.com/YOURUSERNAME/fin330-final-project.git
+cd fin330-final-project
+# Paste the entire HTML code above into app.py
+echo "streamlit
+yfinance
+pandas
+numpy
+plotly" > requirements.txt
+git add .
+git commit -m "Final Project Submission – Streamlit Dashboard"
+git push origin main
